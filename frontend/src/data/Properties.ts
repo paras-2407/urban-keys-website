@@ -70,5 +70,40 @@ export const propertiesData: Property[] = [
       '/image/Shivala/3.jpg',
       '/image/Shivala/4.jpg',
     ]
+  },
+  {
+    id: 4,
+    image: '/image/eden-garden.jpg',
+    title: 'Eden Garden',
+    location: 'Developing Zone, Jaipur',
+    price: 'Residential Plots',
+    beds: 'Plots',
+    baths: 'Planned Community',
+    sqft: 'Multiple Sizes',
+    status: 'For Sale',
+    description: 'Eden Garden is a well-planned residential project in Jaipur, developed to offer peaceful living combined with strong connectivity and future growth potential. Designed with modern infrastructure and green surroundings, the project primarily offers residential plots suitable for independent homes and villas. It features well-laid internal roads, proper drainage, and essential utilities in a pollution-free environment.',
+    galleryImages: [
+      '/image/Eden Garden/1.jpg',
+      '/image/Eden Garden/2.jpg',
+      '/image/Eden Garden/3.jpg',
+      '/image/Eden Garden/4.jpg',
+    ]
+  },
+  {
+    id: 5,
+    image: '/image/imperia-palace.jpg', 
+    title: 'Imperia Palace',
+    location: 'Sikar Road, Jaipur',
+    price: '2, 3 & 4 BHK Apartments',
+    beds: '2-4 Beds',
+    baths: 'Modern Bathrooms',
+    sqft: '1080 - 2417 sqft',
+    status: 'For Sale',
+    description: 'Imperia Palace is a beautifully designed RERA-approved residential project by Panchvati Shri Kripa Group. Located near Sun City Township, it offers spacious apartments with full ventilation and premium finishes. The project boasts modern infrastructure including earthquake-resistant RCC frame, high-speed lifts, a swimming pool, clubhouse, and 24/7 security.',
+    galleryImages: [
+      '/image/Imperia Palace/1.jpg',
+      '/image/Imperia Palace/2.jpg',
+      '/image/Imperia Palace/3.jpg',
+    ]
   }
 ];
